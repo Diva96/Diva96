@@ -3,7 +3,7 @@
 **Computing Science student** (BSc, Coventry University London, graduating 2027) with **2+ years of hands-on IT support experience**. I like building small, reliable tools that make systems easier to run, test and support.
 
 📍 London, UK · Open to graduate & junior roles in **software development, DevOps, QA and IT support** across the UK and Europe
-📫 [divayoga4@gmail.com](mailto:divayoga4@gmail.com)
+📫 [LinkedIn](https://www.linkedin.com/in/divagar-yogananth) · [divayoga4@gmail.com](mailto:divayoga4@gmail.com)
 
 ## 🔧 What I work with
 
