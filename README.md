@@ -18,10 +18,14 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [**Community Wellbeing Hub**](https://github.com/Diva96/community-wellbeing-hub) · [🔗 live site](https://diva96.github.io/community-wellbeing-hub/) | Responsive, accessible 6-page website with an events calendar, a multi-step booking form and real e-mail notifications | HTML, CSS, JavaScript, EmailJS |
+| [**Book Recommendation Engine**](https://github.com/Diva96/book-recommendation-engine) | Collaborative filtering with Jaccard similarity, cold-start handling and a complexity analysis | Python, Tkinter, pytest |
+| [**Smart Room Scheduler**](https://github.com/Diva96/smart-room-scheduler) | Room booking with overlap-based conflict detection, reference numbers and SMTP e-mail confirmations | Python, Tkinter, pytest |
+| [**Inventory Management System**](https://github.com/Diva96/inventory-management-app) | Stock control with low-stock alerts, a reorder approval workflow and monthly buy/sell reports | Python, Tkinter, pytest |
 | [**ContactBook_Python**](https://github.com/Diva96/ContactBook_Python) | Desktop contact manager with role-based login and a MySQL database | Python, Tkinter, MySQL |
-| **helpdesk-toolkit** *(coming soon)* | Scripts that automate common support tasks: user onboarding, disk/health checks | Python, PowerShell |
-| **task-api** *(coming soon)* | REST API with tests, Docker and a CI pipeline | Java, Spring Boot, GitHub Actions |
-| **e2e-test-suite** *(coming soon)* | Automated UI tests with reports in CI | Playwright, pytest |
+| [**Tkinter Calculator**](https://github.com/Diva96/tkinter-calculator) | Scientific calculator with safe expression evaluation | Python, Tkinter |
+
+Each project has a README with screenshots and setup steps, and the Python projects include unit tests for their core logic.
 
 ## 💼 Background
 
@@ -30,4 +34,4 @@
 
 ## 🌱 Right now
 
-Building a portfolio of projects covering development, testing and automation, and studying for the **Azure Fundamentals (AZ-900)** certification.
+Adding new projects to my portfolio regularly, and studying for the **Azure Fundamentals (AZ-900)** certification.
